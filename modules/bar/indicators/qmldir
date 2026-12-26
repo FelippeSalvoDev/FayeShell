@@ -1,0 +1,4 @@
+module qs.modules.bar.indicators
+VolumeIndicator 1.0 VolumeIndicator.qml
+BatteryIndicator 1.0 BatteryIndicator.qml
+NetworkIndicator 1.0 NetworkIndicator.qml

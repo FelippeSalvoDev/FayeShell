@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import qs.modules.theme
+import qs.modules.bar.indicators
 
 Item {
     id: root
@@ -45,6 +46,20 @@ Item {
         Item {
             Layout.fillWidth: !root.vertical
             Layout.fillHeight: root.vertical
+            implicitWidth: endRegion.implicitWidth
+            implicitHeight: endRegion.implicitHeight
+
+            RowLayout {
+                id: endRegion
+                anchors.right: parent.right
+                anchors.verticalCenter: parent.verticalCenter
+                spacing: Appearance.spacing
+
+                SystemTray {}
+                NetworkIndicator {}
+                VolumeIndicator {}
+                BatteryIndicator {}
+            }
         }
     }
 }

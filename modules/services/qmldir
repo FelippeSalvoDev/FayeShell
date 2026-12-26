@@ -1,2 +1,5 @@
 module qs.modules.services
 singleton CompositorService 1.0 CompositorService.qml
+singleton AudioService 1.0 AudioService.qml
+singleton BatteryService 1.0 BatteryService.qml
+singleton NetworkService 1.0 NetworkService.qml
