@@ -4,6 +4,7 @@
 import QtQuick
 import Quickshell
 import qs.modules.bar
+import qs.modules.notifications
 
 ShellRoot {
     id: root
@@ -19,5 +20,10 @@ ShellRoot {
                 modelData: screenContainer.modelData
             }
         }
+    }
+
+    // Popups numa tela só (primaria) para nao duplicar em multi-monitor.
+    NotificationPopups {
+        modelData: Quickshell.screens[0] ?? null
     }
 }
