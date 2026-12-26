@@ -1,0 +1,4 @@
+module qs.modules.theme
+singleton Colors 1.0 Colors.qml
+singleton Typography 1.0 Typography.qml
+singleton Appearance 1.0 Appearance.qml
