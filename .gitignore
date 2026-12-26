@@ -1,0 +1,21 @@
+# Local tools and build output
+.qt/
+.cache/
+build/
+dist/
+artifacts/
+*.qmlc
+*.jsc
+*.log
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
+
+# Private configuration
+.env
+.env.*
+!.env.example
