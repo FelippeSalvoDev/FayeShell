@@ -1,0 +1,5 @@
+module qs.modules.bar
+Bar 1.0 Bar.qml
+BarContent 1.0 BarContent.qml
+Clock 1.0 Clock.qml
+Workspaces 1.0 Workspaces.qml
